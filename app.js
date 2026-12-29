@@ -8,7 +8,7 @@ app.set('view engine','ejs')
 
 
 
-const dbURI = "mongodb+srv://***:****@cluster0.sxa4m.mongodb.net/students?retryWrites=true&w=majority";
+const dbURI = process.env.MONGODB_URI;
 
 mongoose.connect(dbURI,{useNewUrlParser:true ,useUnifiedTopology:true})
 .then((result)=>{console.log('Connected to DB');
